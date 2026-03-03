@@ -1,0 +1,129 @@
+{% extends "layout.html" %}
+
+{% block title %}Welcome | Electricity Load Forecasting{% endblock %}
+
+{% block extra_css %}
+<style>
+    .hero-section {
+        text-align: center;
+        max-width: 800px;
+        animation: fadeInScale 1s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    @keyframes fadeInScale {
+        from {
+            opacity: 0;
+            transform: scale(0.9);
+        }
+
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    .hero-badge {
+        display: inline-block;
+        padding: 0.5rem 1.2rem;
+        background: rgba(0, 242, 254, 0.1);
+        border: 1px solid var(--primary);
+        border-radius: 100px;
+        color: var(--primary);
+        font-size: 0.85rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 2rem;
+    }
+
+    .hero-title {
+        font-size: 4rem;
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 1.5rem;
+        background: linear-gradient(to bottom, #fff 40%, rgba(255, 255, 255, 0.7));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .hero-description {
+        font-size: 1.2rem;
+        color: var(--text-dim);
+        line-height: 1.6;
+        margin-bottom: 3rem;
+    }
+
+    .feature-tags {
+        display: flex;
+        justify-content: center;
+        gap: 1.5rem;
+        margin-top: 4rem;
+    }
+
+    .tag {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.9rem;
+        color: var(--text-dim);
+    }
+
+    .tag-icon {
+        width: 8px;
+        height: 8px;
+        background: var(--primary);
+        border-radius: 50%;
+        box-shadow: 0 0 10px var(--primary);
+    }
+
+    .cta-group {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    .btn-secondary {
+        padding: 1rem 2rem;
+        border-radius: 16px;
+        border: 1px solid var(--border);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.05);
+        border-color: #fff;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <div class="hero-badge">AI-Powered Energy Intelligence</div>
+    <h1 class="hero-title">Optimizing the Future of Power Distribution</h1>
+    <p class="hero-description">
+        Electricity Load Forecasting (ELF) leverages advanced machine learning to predict future energy demands with
+        high precision. By analyzing historical consumption patterns, temporal variables, and institutional data, our
+        system enables grid operators to enhance efficiency, reduce costs, and ensure a stable energy supply.
+    </p>
+
+    <div class="cta-group">
+        <a href="/dashboard" class="btn-primary">ACCESS PREDICTIVE ENGINE</a>
+        <a href="/details" class="btn-secondary">EXPLORE ANALYTICS</a>
+    </div>
+
+    <div class="feature-tags">
+        <div class="tag">
+            <div class="tag-icon"></div> Real-time Predictions
+        </div>
+        <div class="tag">
+            <div class="tag-icon"></div> Historical Lag Analysis
+        </div>
+        <div class="tag">
+            <div class="tag-icon"></div> Pattern Recognition
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,105 @@
+{% extends "layout.html" %}
+
+{% block title %}Support | ELF System{% endblock %}
+
+{% block extra_css %}
+<style>
+    .contact-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: center;
+    }
+
+    .info-card {
+        padding: 2rem;
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 24px;
+        border: 1px solid var(--border);
+        transition: 0.3s;
+    }
+
+    .info-card:hover {
+        background: rgba(255, 255, 255, 0.05);
+        transform: translateY(-5px);
+        border-color: var(--primary);
+    }
+
+    .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .icon-box {
+        width: 50px;
+        height: 50px;
+        background: rgba(0, 242, 254, 0.1);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        color: var(--primary);
+    }
+
+    .form-lite input,
+    .form-lite textarea {
+        width: 100%;
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid var(--border);
+        padding: 1rem;
+        border-radius: 12px;
+        color: #fff;
+        margin-bottom: 1rem;
+    }
+
+    .form-lite textarea {
+        height: 120px;
+        resize: none;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="glass-card">
+    <div style="margin-bottom: 3rem; text-align: center;">
+        <h1 style="font-size: 2.5rem; font-weight: 800;">Support Center</h1>
+        <p style="color: var(--text-dim);">Connect with the ELF Engineering Team</p>
+    </div>
+
+    <div class="contact-container">
+        <div>
+            <div class="info-card" style="margin-bottom: 1.5rem;">
+                <div class="contact-item">
+                    <div class="icon-box">📍</div>
+                    <div>
+                        <p style="font-weight: 700;">Global Headquarters</p>
+                        <p style="color: var(--text-dim); font-size: 0.9rem;">Kochi, Kerala, India</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="icon-box">📧</div>
+                    <div>
+                        <p style="font-weight: 700;">Technical Support</p>
+                        <p style="color: var(--text-dim); font-size: 0.9rem;">support@elf预测.ai</p>
+                    </div>
+                </div>
+            </div>
+            <p style="color: var(--text-dim); font-size: 0.8rem; line-height: 1.6;">
+                Our Kochi-based engineering hub specializes in grid-scale AI integration and demand response
+                optimization.
+            </p>
+        </div>
+
+        <div class="form-lite">
+            <h3 style="margin-bottom: 1rem;">Direct Inquiry</h3>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Organization Email">
+            <textarea placeholder="Describe your inquiry..."></textarea>
+            <button class="btn-primary" style="width: 100%;">SEND MESSAGE</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
